@@ -44,7 +44,7 @@ Mentorschap wiki met verslagen - https://github.com/TZGaming/mentor/wiki
 ## 3.3.1 Luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
 Sprint 14 review bij Q42 - https://github.com/fdnd-agency/q42museumplatform/issues/17
 
-Sprint 15 review met eigen notities - https://github.com/fdnd-agency/q42museumplatform/issues/33
+Sprint 15 review met eigen notities - https://github.com/fdnd-agency/q42museumplatform/issues/33#issuecomment-6665523746
 
 ## 3.3.2 Kan ontwerpkeuzes, eigen ideeën en producten overtuigend overbrengen aan belanghebbenden.
 Squad Page README - https://github.com/Kayleighhhhh/your-tribe-for-life-squad-page/blob/main/README.md

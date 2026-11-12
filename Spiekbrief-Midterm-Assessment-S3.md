@@ -75,6 +75,8 @@ cites= citeert (heeft met slug naam te maken)
 
 - Squad page overzichtspagina - https://github.com/Kayleighhhhh/your-tribe-for-life-squad-page/blob/main/src/routes/%2Bpage.svelte
 
+  _Laat hier de split code zien van de voornaam_
+
 Q42 heeft nog geen complexe code vanwege logische redenen
 
 # Lerend Vermogen
@@ -85,5 +87,5 @@ Q42 heeft nog geen complexe code vanwege logische redenen
 ## 3.5.2 Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij leertaken, deelt ervaring binnen de tribe en leert van anderen.
 - Boilerplate embed laten zien van i-love-web, Q42 teams chat waarin ik het heb gedeeld, of random kanaal post van mij en Sieuwke
 
-## 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
+## [UITSLUITEN] 3.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen en maakt dit bespreekbaar.
 - Sprint 14 Retrospect - https://github.com/fdnd-agency/q42museumplatform/blob/dev/CONTRIBUTING.md
